@@ -10,7 +10,7 @@ def gaussxw(N):
     Argumentos:
         N (int): Número de puntos de muestreo.
 
-    Regresa:
+    Resultrado:
         tuple: Una tupla (x, w) con los puntos y pesos en el intervalo [-1, 1].
     """
     # Obtenemos las raíces (x) y los pesos (w) de los polinomios de Legendre
@@ -31,7 +31,7 @@ def gaussxwab(a, b, x, w):
         x (array): Puntos en el intervalo [-1, 1].
         w (array): Pesos en el intervalo [-1, 1].
 
-    Regresa:
+    Resultado:
         tuple: Una tupla (xp, wp) con los puntos y pesos mapeados al intervalo [a, b].
     """
     # Ajustamos los puntos al nuevo intervalo usando la fórmula de traslación
@@ -53,7 +53,7 @@ def integrate_sin_x2(N, a=0, b=1):
         a (float): Límite inferior (por defecto 0).
         b (float): Límite superior (por defecto 1).
 
-    Regresa:
+    Resultado:
         float: El resultado numérico de la integral calculada.
     """
     # 1. Calculamos los puntos y pesos estándar
