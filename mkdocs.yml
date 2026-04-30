@@ -1,0 +1,23 @@
+site_name: Documentación - Cuadratura Gaussiana
+site_url: https://github.io
+repo_url: https://github.com/rsaborio041000/Sum
+
+theme:
+  name: material
+
+plugins:
+  - search
+  - mkdocstrings:
+      handlers:
+        python:
+          setup_commands:
+            - import sys
+            - sys.path.append('.')
+
+markdown_extensions:
+  - pymdownx.arithmatex:
+      generic: true
+
+extra_javascript:
+  - javascripts/mathjax.js
+  - https://unpkg.com
